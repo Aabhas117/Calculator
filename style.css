@@ -1,0 +1,29 @@
+html, body {
+  height: 100%;
+  width: 100%;
+  font-family: 'Roboto', sans-serif; 
+}
+
+
+
+.button{
+  width: 65px;
+  padding: 22px;
+  margin: 0 3px;
+  border: 3px solid rgb(32, 27, 27);
+  border-radius: 10px;
+  cursor: pointer;
+  color:rgb(211, 25, 25);
+}
+
+.row{
+  margin: 10px 0;
+}
+.row input{
+  width: 290px;
+  font-size: 20px;
+    margin: 0;
+    padding: 12px 0px;
+    border: 3px solid rgb(19, 18, 18);
+    border-radius: 4px;
+}
